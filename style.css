@@ -132,6 +132,40 @@ body > h1 {
     text-transform: uppercase;
 }
 
+
+section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 15px;
+}
+
+section div {
+    background-color: white;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid pink;
+    border-radius: 8px;
+}
+
+section img {
+    width: 120px;
+    height: 110px;
+    object-fit: contain;
+}
+
+section p {
+    font-size: 13px;
+    margin: 5px;
+}
+
+section p:last-child {
+    color: deeppink;
+    font-weight: bold;
+}
+
+
+
 .photo {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -183,50 +217,64 @@ body > h1 {
 }
 
 
+
 .vioce {
-    text-align: center;
-    background-color: #825C5C;
-    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.226);
     color: white;
+    text-align: center;
+    padding: 25px;
 }
 
 .vioce h1 {
-    color: white;
-    font-size: 30px;
-}
-
-.vioce h2 {
-    color: pink;
+    color: deeppink;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
 }
 
 .contact {
-    color: white;
-    padding: 20px;
-    text-align: center;
+    background-color: #222;
+    padding: 15px;
+    margin: 15px auto;
+    width: 300px;
+    border-radius: 10px;
+}
+
+.contact h2 {
+    color: deeppink;
 }
 
 .contact h3 {
-    font-size: 20px;
-}
-header {
-    margin-bottom: 5px;
+    color: pink;
+    margin: 10px;
 }
 
 .contact p1 {
-    font-size: 16px;
-    display: block;
-    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.vioce h2 {
+    color: deeppink;
+    margin: 15px;
 }
 
 .vioce input {
     width: 250px;
-    padding: 12px;
-    margin: 8px;
-    border: 1px solid pink;
+    padding: 10px;
+    margin: 7px;
+    border: none;
     border-radius: 5px;
     outline: none;
 }
 
+.vioce input:focus {
+    border: 2px solid deeppink;
+}
+
+.vioce i {
+    color: deeppink;
+    font-size: 20px;
+}
 
 @media (max-width: 600px) {
 
