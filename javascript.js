@@ -9,6 +9,7 @@ const searchBtn = document.getElementById("searchBtn");
 console.log("Search box element:", searchBox);
 console.log("Search button element:", searchBtn);
 
+
 const listproducts=[
     {name:"bag",price:1000,description:"A stylish bag for everyday use",image:"https://images.pexels.com/photos/29709958/pexels-photo-29709958.jpeg"},
     {name:"shoes",price:2000,description:"Comfortable shoes for all occasions",image:"https://images.pexels.com/photos/15878214/pexels-photo-15878214.jpeg"},
